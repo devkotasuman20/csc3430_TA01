@@ -1,0 +1,6 @@
+---
+- hosts: all
+  tasks:
+    - name: Initialize inventory
+      meta: noop
+
