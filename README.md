@@ -1,5 +1,29 @@
 # CSC3430 T3 Tech Artefact 01
 
+## Rationale and Learning Objectives
+
+This tech artefact is designed as a hands-on exercise to test your skills in using automation tools,
+and in choosing appropriate methods to install and configure software on virtual resources.  You will 
+apply the knowledge gained in classes to deploy two virtual machines, use Ansible software to install
+and configure software and to validate the correctness of the machine state.
+
+You are encouraged to use external resources linked below; in particular the ansible documentation 
+to choose apprpriate modules.  Use of AI to write/draft the playbooks is not allowed.  This assessment is 
+intended for you apply your knowledge and research skill to develop these yourself.
+
+This assessment covers Course Learning Outcomes 1 and 2
+1. Confidently select, apply, and manage a variety of systems, environments, tools, services, and virtual resources on different computing platforms
+1. Administer diverse operating systems on personal computers, installing and maintaining applications, tools and services, and automating recurrent tasks using shell scripting 
+
+## General instructions
+
+1. Read this document thoroughly
+  - it contains resources, specific task instructions and also indications of the marks allocated to each task
+  - The submission instructins particularly must be read carefully
+1. This document should be read in conjunction with the UniSQ Task Sheet linked on the Study Desk Assessment tab for this assessment for indications about academic integrity, etc.
+1. Please place questions regarding the assessment on the course forum in the first instance
+1. For extensions, a reminder that you must apply using your Student Centre or by following links provided on the Study Desk Assessment tab
+
 ## Resources
 
 - Virtual Machine (Azure Labs)
@@ -12,13 +36,15 @@
   - `index.j2` - Jinja template for index.html
   - `Caddyfile` - configuration file for Caddy webserver
 - Make use of the Ansible documentation, especially the [Ansible collections documentation](https://docs.ansible.com/collections.html) to find modules to do the things you need to do!
+  - Where possible, use Ansible `builtin` modules, but you are not restricted to them
 
 ## Setup Instructions
 
 - On your Azure Labs host, clone this repository:
 
 ```bash
-git clone https://gitea.usq.edu.au/mengelm/csc3430TA01.git
+$ cd ~
+$ git clone https://gitea.usq.edu.au/mengelm/csc3430TA01.git
 ```
 
 - Important: If you do not have access to the USQ Gitea Server ([link here](https://gitea.usq.edu.au)) contat the course coordinator IMMEDIATELY
