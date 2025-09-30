@@ -17,12 +17,12 @@ This assessment covers Course Learning Outcomes 1 and 2
 
 ## General instructions
 
-1. Read this document thoroughly
+- Read this document thoroughly
   - it contains resources, specific task instructions and also indications of the marks allocated to each task
   - The submission instructins particularly must be read carefully
-1. This document should be read in conjunction with the UniSQ Task Sheet linked on the Study Desk Assessment tab for this assessment for indications about academic integrity, etc.
-1. Please place questions regarding the assessment on the course forum in the first instance
-1. For extensions, a reminder that you must apply using your Student Centre or by following links provided on the Study Desk Assessment tab
+- This document should be read in conjunction with the UniSQ Task Sheet linked on the Study Desk Assessment tab for this assessment for indications about academic integrity, etc.
+- Please place questions regarding the assessment on the course forum in the first instance
+- For extensions, a reminder that you must apply using your Student Centre or by following links provided on the Study Desk Assessment tab
 
 ## Resources
 
