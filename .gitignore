@@ -1,5 +1,4 @@
 **/.vagrant
 sampledb.yml
 sampleweb.yml
-samplecombine.yml
-
+sampledeploy.yml

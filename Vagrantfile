@@ -38,8 +38,8 @@ Vagrant.configure("2") do |config|
 
   config.vm.provision "ansible" do |ansible|
     ansible.groups = {
-      "web01" => ["webservers"],
-      "db01" => ["dbservers"]
+      "webservers" => ["web01"],
+      "dbservers" => ["db01"]
       }
       ansible.playbook = "initansible.yml"
       ansible.compatibility_mode = "2.0"
