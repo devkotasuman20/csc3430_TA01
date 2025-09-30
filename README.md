@@ -72,9 +72,10 @@ vagrant up
 - This playbook will configure the servers in the `dbservers` inventory group
 - The playbook will need to:
   - Install the Postgres database server (version 16)
-    - Documentation for how to install is [located here](https://wiki.alpinelinux.org/wiki/Postgresql_16)
+    - Documentation for how to install on Alpine Linux is [located here](https://wiki.alpinelinux.org/wiki/Postgresql_16)
     - Note **that you only need to install the package**; none of the other configuration noted in the documentation is required 
   - Ensure the `postgresql` service is running and set to start at boot
+    - Note that Alpine Linux uses `open-rc` not `systemd` for controlling services, but you should be able to find a generic package for managing Linux *services*
 
 ### Task 2 - Set up web server (10 marks)
 
