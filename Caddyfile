@@ -1,3 +1,5 @@
 :80 {
   root * /var/lib/html
+  file_server
   }
+
