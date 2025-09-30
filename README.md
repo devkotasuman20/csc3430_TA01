@@ -19,7 +19,7 @@ This assessment covers Course Learning Outcomes 1 and 2
 
 - Read this document thoroughly
   - it contains resources, specific task instructions and also indications of the marks allocated to each task
-  - The submission instructins particularly must be read carefully
+  - The submission instructions particularly must be read carefully
 - This document should be read in conjunction with the UniSQ Task Sheet linked on the Study Desk Assessment tab for this assessment for indications about academic integrity, etc.
 - Please place questions regarding the assessment on the course forum in the first instance
 - For extensions, a reminder that you must apply using your Student Centre or by following links provided on the Study Desk Assessment tab
@@ -28,15 +28,15 @@ This assessment covers Course Learning Outcomes 1 and 2
 
 - Virtual Machine (Azure Labs)
   - Registration Link: [Click here](https://labs.azure.com/register/6xg37lr3f)
-- `asciinema` software (is installed on the Azure Lab host)
+- `asciinema` software (already installed on the Azure Lab host)
 - This git repository with:
   - `Vagrantfile` to create two VMs and Ansible Inventory file
   - `initansible.yml` playbook used by `Vagrantfile` to initialise inventory
   - `ansible.cfg` which allows pointing to inventory file as per prac classes
-  - `index.j2` - Jinja template for index.html
-  - `Caddyfile` - configuration file for Caddy webserver
+  - `Caddyfile` - configuration file for the Caddy webserver that is to be installed
+  - `index.j2` - Jinja template for the index.html that will be served by Caddy
 - Make use of the Ansible documentation, especially the [Ansible collections documentation](https://docs.ansible.com/collections.html) to find modules to do the things you need to do!
-  - Where possible, use Ansible `builtin` modules, but you are not restricted to them
+  - Where possible, use Ansible `builtin` modules. You may use other modules if needed.
 
 ## Setup Instructions
 
@@ -68,7 +68,7 @@ vagrant up
 
 ### Task 1 - Set up database server (4 marks)
 
-- Create Ansible playbook called `dbsetup.yml`
+- Create an Ansible playbook called `dbsetup.yml`
 - This playbook will configure the servers in the `dbservers` inventory group
 - The playbook will need to:
   - Install the Postgres database server (version 16)
@@ -79,7 +79,7 @@ vagrant up
 
 ### Task 2 - Set up web server (10 marks)
 
-- Create Ansible playbook called `websetup.yml`
+- Create an Ansible playbook called `websetup.yml`
 - This playbook will configure the servers in the `webservers` inventory group
 - The playbook will need to:
   - Install the Caddy web server
@@ -98,7 +98,7 @@ vagrant up
 - Combine the two playbooks into a single playbook called `deploy.yml`
 - This playbook will configure all of the servers
 - The playbook will:
-  - Install the packages `nano` and `git` to **all** servers
+  - Install the packages `nano`, `tree`, `ncdu`, `git` and `tig` to **all** servers
   - Perform all of the tasks from `dbsetup.yml` on the `dbservers` hosts only
   - Perform all of the tasks from `websetup.yml` on the `webservers` hosts only
 - This need to be done in a single playbook and single play
